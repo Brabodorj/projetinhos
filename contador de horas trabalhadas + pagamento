@@ -1,0 +1,4 @@
+nome = input('Digite o nome do funcionário: ')
+horas = float(input('Digite quantas horas o funcionário trabalhou (apenas números exatos) : '))
+pg = horas * 10
+print(f'O funcionário {nome} trabalhou {horas} horas \nO pagamento do funcionário é de R${pg:.2f} ')
