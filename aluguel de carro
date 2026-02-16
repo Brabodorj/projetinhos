@@ -1,0 +1,6 @@
+d = int(input('Quantos dias alugados: '))
+vd = d * 100
+km = float(input('Quantos km rodados: '))
+kv = km * 0.3
+t = km + vd
+print(f'O total a pagar pelo aluguel do veículo é de R${t:.2f}')
